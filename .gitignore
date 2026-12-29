@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+build/
+*.apk
+*.workspace
+Project Backups/
+~$*
+secrets.h
+.env
